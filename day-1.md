@@ -11,3 +11,8 @@ def square(x):
 
 print(square(5))
 ```
+## Adding Images
+
+![Mona the Octocat](https://octodex.github.com/images/original.png)
+
+<img src="https://octodex.github.com/images/original.png" alt="Mona the Octocat" width="200">
